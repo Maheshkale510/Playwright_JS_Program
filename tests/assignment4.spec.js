@@ -17,9 +17,6 @@ function bank()
     console.log(d);
      console.log("inside function");
 
-
-   
-
 if(true)
 
 {
